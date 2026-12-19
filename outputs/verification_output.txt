@@ -1,0 +1,9 @@
+=== Lean 4.35.0 (-DwarningAsError=true) on PC4229.lean ===
+'PhaseRecords.mixed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseRecords.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseRecords.schur_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseRecords.gram_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseRecords.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python offline verifier (python3 -I -B verify_pc4229.py) ===
+PASS  rotation, pulse, Walsh and record compression checks
